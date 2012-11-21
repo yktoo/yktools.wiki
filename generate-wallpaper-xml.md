@@ -14,9 +14,9 @@ The script is quite flexible. Use it as follows:
 Where:
 * `options`        Any combination of the following:
   * `-d <number>`  Override default display duration (1795 seconds, ca. half an hour)
-  * `-s <mode>`    Sort the files according to mode, whose values are:
-    * `name`       Sort by file path and name
-    * `shuffle`    Randomize file order
+  * `-s <mode>`    Sort the files according to mode, whose values are:  
+`name`       Sort by file path and name  
+`shuffle`    Randomize file order
   * `-t <number>`  Override default transition duration (5 seconds). If 0, no transition is used
   * `-v`           Verbose output
   * `-w`           Set the generated XML file as current wallpaper
