@@ -5,9 +5,7 @@ However GNOME since 2.28 allows assigning a slide show as wallpaper by providing
 
 So I decided to create a simple script that generates an XML file for a given set of images and, optionally, sets that as the current wallpaper. It requires GNOME 3+ or Ubuntu (11.10 or later).
 
-## Parameters
-
-The script is quite flexible. Use it as follows:
+## Synopsis
 
 `generate-wallpaper-xml [options] pictures_dir xml_file`
 
