@@ -18,6 +18,11 @@ Where:
 * `pictures_dir` Path to directory with pictures to process
 * `album_name` Name of the destination Picasa album. Mandatory unless `-U` is specified.
 
+## Requires
+
+* [ImageMagick](http://www.imagemagick.org/): `sudo apt-get install imagemagick`
+* [googlecl](http://code.google.com/p/googlecl/): download and install the .deb package
+
 ## Usage examples
 
 1. `picasa-upload ~/Pictures/blog "My blog"`  
