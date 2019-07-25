@@ -12,4 +12,5 @@ touchpad-toggle
 
 ## See also
 
+* [This blog post](https://yktoo.com/blog/post/305) for more background information.
 * Script [source code](https://github.com/yktoo/yktools/blob/master/touchpad-toggle) on GitHub.
