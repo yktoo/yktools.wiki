@@ -2,7 +2,7 @@ Rewrites files, partitions or entire devices in-place, without needing to copy t
 
 This rather simple C program was originally written to address performance issues on Samsung EVO 840 SSDs.
 
-**You are strongly recommended to read [this original post](https://yktoo.com/blog/post/255) prior to using it.**
+**You are strongly recommended to read [this original post](https://yktoo.com/en/blog/post/255) prior to using it.**
 
 ## Synopsis
 
@@ -37,5 +37,5 @@ This program comes with ABSOLUTELY NO WARRANTY whatsoever, use it entirely at yo
 
 ## See also
 
-* [Detailed blog post](https://yktoo.com/blog/post/255) about `rewrite-inplace`, with more background information, details, and examples. 
+* [Detailed blog post](https://yktoo.com/en/blog/post/255) about `rewrite-inplace`, with more background information, details, and examples. 
 * Program [source code](https://github.com/yktoo/yktools/blob/master/rewrite-inplace.c) on GitHub.
